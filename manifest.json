@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "QRコードリーダー (右クリック)",
+  "version": "1.0",
+  "description": "画像上のQRコードを右クリックしてURLを読み取ります。",
+
+  "icons": {
+    "16": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  },
+
+  "permissions": [
+    "contextMenus",
+    "scripting"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
